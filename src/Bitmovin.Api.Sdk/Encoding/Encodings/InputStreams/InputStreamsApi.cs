@@ -15,6 +15,7 @@ using Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams.Subtitles;
 using Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams.Captions;
 using Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams.DolbyAtmos;
 using Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams.DolbyVision;
+using Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams.Hdr10Plus;
 
 namespace Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams
 {
@@ -43,6 +44,7 @@ namespace Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams
             Captions = new CaptionsApi(apiClientFactory);
             DolbyAtmos = new DolbyAtmosApi(apiClientFactory);
             DolbyVision = new DolbyVisionApi(apiClientFactory);
+            Hdr10Plus = new Hdr10PlusApi(apiClientFactory);
         }
 
         /// <summary>
@@ -94,6 +96,10 @@ namespace Bitmovin.Api.Sdk.Encoding.Encodings.InputStreams
         /// Gets the DolbyVision API
         /// </summary>
         public DolbyVisionApi DolbyVision { get; }
+        /// <summary>
+        /// Gets the Hdr10Plus API
+        /// </summary>
+        public Hdr10PlusApi Hdr10Plus { get; }
 
         /// <summary>
         /// Input Stream Details

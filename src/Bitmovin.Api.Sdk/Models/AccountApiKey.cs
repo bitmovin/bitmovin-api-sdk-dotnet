@@ -11,7 +11,7 @@ using Bitmovin.Api.Sdk.Models;
 namespace Bitmovin.Api.Sdk.Models
 {
     /// <summary>
-    /// AccountApiKey
+    /// API key of the account. &#x60;name&#x60; holds the optional name given when the key was created (see &#x60;AccountApiKeyCreateRequest&#x60;); it is &#x60;null&#x60; for keys created without a name and cannot be changed afterwards.
     /// </summary>
     public class AccountApiKey : BitmovinResource
     {

@@ -31,9 +31,10 @@ namespace Bitmovin.Api.Sdk.Account.ApiKeys
         /// <summary>
         /// Create Api Key
         /// </summary>
-        public async Task<Models.AccountApiKey> CreateAsync()
+        /// <param name="accountApiKeyCreateRequest">Optional API key properties. Omitting the body or sending an empty object creates an API key without a name.</param>
+        public async Task<Models.AccountApiKey> CreateAsync(Models.AccountApiKeyCreateRequest accountApiKeyCreateRequest = null)
         {
-            return await _apiClient.CreateAsync();
+            return await _apiClient.CreateAsync(accountApiKeyCreateRequest);
         }
 
         /// <summary>
@@ -66,7 +67,7 @@ namespace Bitmovin.Api.Sdk.Account.ApiKeys
         {
             [Post("/account/api-keys")]
             [AllowAnyStatusCode]
-            Task<Models.AccountApiKey> CreateAsync();
+            Task<Models.AccountApiKey> CreateAsync([Body] Models.AccountApiKeyCreateRequest accountApiKeyCreateRequest);
 
             [Delete("/account/api-keys/{api_key_id}")]
             [AllowAnyStatusCode]

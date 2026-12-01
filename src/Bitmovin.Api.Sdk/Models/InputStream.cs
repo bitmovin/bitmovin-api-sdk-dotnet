@@ -27,6 +27,7 @@ namespace Bitmovin.Api.Sdk.Models
     [JsonSubtypes.KnownSubType(typeof(DvbSubtitleInputStream), "DVB_SUBTITLE")]
     [JsonSubtypes.KnownSubType(typeof(DolbyAtmosIngestInputStream), "DOLBY_ATMOS")]
     [JsonSubtypes.KnownSubType(typeof(DolbyVisionInputStream), "DOLBY_VISION")]
+    [JsonSubtypes.KnownSubType(typeof(Hdr10PlusInputStream), "HDR10_PLUS")]
 
     public class InputStream : BitmovinResource
     {

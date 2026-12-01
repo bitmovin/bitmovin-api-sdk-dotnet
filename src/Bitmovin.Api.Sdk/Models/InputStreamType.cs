@@ -83,6 +83,12 @@ namespace Bitmovin.Api.Sdk.Models
         /// DOLBY_VISION
         /// </summary>
         [EnumMember(Value = "DOLBY_VISION")]
-        DOLBY_VISION
+        DOLBY_VISION,
+
+        /// <summary>
+        /// HDR10_PLUS
+        /// </summary>
+        [EnumMember(Value = "HDR10_PLUS")]
+        HDR10_PLUS
     }
 }
